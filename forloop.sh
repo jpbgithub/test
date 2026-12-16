@@ -10,7 +10,7 @@ echo "Loop count: $loop_counter"
 for ((counter=1; counter<=loop_counter; counter++))
 do
    # echo "$counter"
-    echo "This is pass $counter"
+    echo "This is a loop pass $counter"
 done
 echo "That was great!"
 
